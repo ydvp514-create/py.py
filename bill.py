@@ -1,0 +1,10 @@
+print("welcome to the bill slipter app :" )
+print (float(input("enter total bill amount : ")))
+pepole= (int(input("enter number of people : ")))
+print(pepole)
+print (   input("enter trip persentech 0/5/10/15/20  : "))
+
+print ('Trip amount :')
+print (' total bill with Trip amount :')
+print (' each person pay  amount  :')
+print(" woud you like to caiculat another bill :" )
